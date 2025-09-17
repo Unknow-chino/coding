@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+
+
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/questionTV"
+        android:layout_width="360dp"
+        android:layout_height="wrap_content"
+        android:text="is water wet?"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/trueBTN"
+        android:layout_width="wrap_content"
+        android:layout_height="74dp"
+        android:text="True"
+        android:textSize="32sp" />
+
+    <Button
+        android:id="@+id/falseBTN"
+        android:layout_width="wrap_content"
+        android:layout_height="74dp"
+        android:text="false"
+        android:textSize="32sp" />
+
+
+    <Button
+        android:id="@+id/doneBTN"
+        android:layout_width="wrap_content"
+        android:layout_height="74dp"
+        android:text="done"
+        android:textSize="32dp" />
+
+</LinearLayout>
